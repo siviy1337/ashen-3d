@@ -1,0 +1,25 @@
+[package]
+name = "ashen_3d"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "ashen_3d"
+crate-type = ["cdylib"]
+
+[dependencies]
+bevy = "0.15"
+rand = "0.8"
+
+[package.metadata.android]
+package = "com.ashen.game3d"
+label = "Пепельный квартал 3D"
+fullscreen = true
+
+[package.metadata.android.activity]
+screen_orientation = "landscape"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
